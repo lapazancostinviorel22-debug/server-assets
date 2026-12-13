@@ -1,2 +1,0 @@
-# server-assets
-server-assets
